@@ -33,6 +33,10 @@ const CATALOG = [
  */
 const TICKETS = [
   { name: 'Eintritt Übungsabend', priceCents: 1000, category: 'eintritt', costCents: 6, source: 'inkl. 1 Eventband (100er-Pack 5,99 €)' },
+  { name: 'Eintritt Silvester Vorverkauf', priceCents: 2500, category: 'eintritt', costCents: 6, source: 'Silvester 31.12.2026 · Vorverkauf · inkl. 1 Eventband' },
+  { name: 'Eintritt Silvester Abendkasse', priceCents: 3000, category: 'eintritt', costCents: 6, source: 'Silvester 31.12.2026 · Abendkasse · inkl. 1 Eventband' },
+  { name: 'Eintritt Silvester ab 1 Uhr', priceCents: 1500, category: 'eintritt', costCents: 6, source: 'Silvester 31.12.2026 · ab 1 Uhr nachts · inkl. 1 Eventband' },
+  { name: 'Eintritt Silvester Gästeliste', priceCents: 0, category: 'eintritt', costCents: 6, source: 'Silvester 31.12.2026 · Gästeliste, frei · inkl. 1 Eventband' },
   { name: 'Workshop-Teilnehmer bleibt (inkl.)', priceCents: 0, category: 'eintritt', costCents: 6, source: 'Workshop-Teilnehmer zum Übungsabend, inkl. 1 Eventband' },
   { name: 'Workshop Einzel', priceCents: 2000, category: 'workshop', costCents: 0 },
   { name: 'Workshop mit Partner (p. P.)', priceCents: 1500, category: 'workshop', costCents: 0, source: 'pro Person – Paar = 2× tippen' },
